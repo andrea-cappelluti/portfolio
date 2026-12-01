@@ -5,13 +5,13 @@ export default `
 - AI engineer and data scientist, from Rome, based in Milan, Italy.
 - AI Engineer at Yellow Tech in Milan since August 2026.
 - Builds AI agents; his MSc thesis forecasts passenger check-ins at Rome Fiumicino airport.
-- Early in his career: he finished his master's in 2026 and has worked full time as an AI engineer since August 2026, after an internship and a short analyst role earlier in 2026.
+- Early in his career: he finished his master's in 2026, with 110/110 cum laude and a special mention, and has worked full time as an AI engineer since August 2026, after an internship and a short analyst role earlier in 2026.
 - Portfolio site pages: /work, /projects, /thesis, /about, /contact.
 
 ## Summary
 
 - Three roles in 2026, alongside a master's in data science: Data Science Intern at Basco&T Consulting (Feb - Apr 2026), Customer Insights Analyst at MSX International (Apr - Jul 2026), AI Engineer at Yellow Tech (Aug 2026 - now).
-- Education: BSc Economics and Big Data at Roma Tre University (2021 - 2024), MSc Data Science and Management at LUISS Guido Carli (2024 - 2026), Erasmus+ semester at TalTech in Tallinn (Sep 2025 - Feb 2026).
+- Education: BSc Economics and Big Data at Roma Tre University (2021 - 2024, 102/110), MSc Data Science and Management at LUISS Guido Carli (2024 - 2026, 110/110 cum laude with special mention), Erasmus+ semester at TalTech in Tallinn (Sep 2025 - Feb 2026).
 - Two theses: BSc thesis on artificial intelligence in online platforms (2024), MSc thesis on forecasting check-in show-up at Rome Fiumicino (2026).
 - The site shows 7 projects: the MSc thesis, 3 with companies (MobilityLens, Reply project, Unieuro project), 2 academic projects and 1 open-source project (Computer and browser use with Jev).
 - Work built on language models (LLMs): the OCR + LLM document pipelines at Yellow Tech, the MobilityLens RAG system (LLM APIs) and the multi-agent analytics project (GPT-4.1). The Jev project uses TypeSafe's System One decision model, which returns probabilities rather than text. Timestral and TimesFM, used for the thesis data, are time-series foundation models, not language models.
@@ -100,7 +100,7 @@ export default `
 
 - MSc thesis at LUISS Guido Carli, 2026, page /thesis. Site headline: "Check-in demand forecasting at Rome Fiumicino". Code: https://github.com/andrea-cappelluti/thesis-project-check-in-forecast
 - CV title: Forecasting Passenger Check-in Show-up Curves at Rome Fiumicino Airport: A Machine Learning Approach.
-- Subject: machine learning. Advisor Giuseppe F. Italiano, co-advisor Vincenzo Lomonaco.
+- Subject: machine learning. Advisor Giuseppe F. Italiano, co-advisor Vincenzo Lomonaco. Andrea graduated with 110/110 cum laude and a special mention (see "Education").
 - Goal: forecast how many passengers reach the check-in desks at Rome Fiumicino, quarter hour by quarter hour, so the airport can staff the desks ahead.
 - Data: 29.5M check-in records, 520K departures linked, 3+ years of history.
 - Check-ins are counted in bins from 5 to 30 minutes and forecast from one hour to one week ahead.
@@ -124,7 +124,8 @@ export default `
 ## Education
 
 ### LUISS Guido Carli, Rome - MSc Data Science and Management (2024 - 2026)
-- Taught in English. The CV gives 09/2024 - 10/2026 and lists it as attending.
+- Taught in English. The CV gives 09/2024 - 10/2026.
+- Final grade: 110/110 cum laude with special mention (in Italian: 110 e lode con menzione speciale). 110 cum laude is the top mark of an Italian degree. At LUISS the special mention is an extra distinction that the degree committee can grant only by unanimous vote, and only to graduates who already have full marks with honours.
 - Thesis: see "Thesis".
 - Course grades: Econometrics 30 cum laude, Technology Entrepreneurship 30 cum laude, Advanced Statistics 29, Machine Learning 28, Data Visualization 28, Data Privacy and Security 27.
 
